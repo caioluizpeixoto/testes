@@ -29,8 +29,7 @@ export function FinalCtaSection() {
               '26 jogos bíblicos imprimíveis',
               '5 bônus exclusivos',
               'Acesso vitalício',
-              'Uso ilimitado',
-              'Atualizações futuras'
+              'Uso ilimitado'
             ]}
             buttonText="Quero o Kit Completo"
             isPopular={true}

@@ -31,8 +31,7 @@ export function HeroSection() {
                 '26 jogos bíblicos imprimíveis',
                 '5 bônus exclusivos',
                 'Acesso vitalício',
-                'Uso ilimitado para ensino/igreja',
-                'Atualizações futuras'
+                'Uso ilimitado para ensino/igreja'
               ]}
               buttonText="Quero o Kit Completo + Bônus"
               isPopular={true}
