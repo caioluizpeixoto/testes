@@ -17,7 +17,7 @@ export function FinalCtaSection() {
             planName="Plano Comum"
             price={10}
             description="Inclui apenas os 26 jogos imprimíveis."
-            features={['26 jogos bíblicos imprimíveis', 'Acesso imediato', 'Acesso vitalício']}
+            features={['26 jogos bíblicos imprimíveis', 'Acesso imediato', 'Acesso vitalício', '7 dias de garantia']}
             buttonText="Quero só os Jogos"
             isPopular={false}
           />
