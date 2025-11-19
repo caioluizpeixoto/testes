@@ -77,27 +77,27 @@ export const bonuses: { icon: Icon; title: string; description: string }[] = [
     {
       icon: Gift,
       title: "30 Desafios Bíblicos em Família",
-      description: "Um PDF que transforma qualquer noite comum em um momento espiritual com desafios rápidos e divertidos."
+      description: "Transforme qualquer noite em um momento espiritual com desafios rápidos e divertidos."
     },
     {
       icon: BookHeart,
       title: "20 Desenhos Bíblicos para Colorir",
-      description: "Heróis bíblicos, histórias marcantes e cenas icônicas. A criança colore enquanto aprende e se inspira."
+      description: "Heróis e cenas icônicas para a criança colorir enquanto aprende e se inspira."
     },
     {
       icon: Calendar,
-      title: "Planner Devocional Infantil de 30 dias",
-      description: "Uma ferramenta visual e poderosa para ajudar os pais a manterem uma rotina devocional com a criança."
+      title: "Planner Devocional Infantil",
+      description: "Uma ferramenta visual para ajudar os pais a manterem uma rotina devocional com a criança."
     },
     {
       icon: FileText,
-      title: "Ebook: Ensinar a Bíblia Para Crianças Sem Ser Chato",
-      description: "Mini-guia prático com técnicas leves e eficazes para pais e líderes ensinarem com mais leveza."
+      title: "Ebook: Ensinar a Bíblia Sem Ser Chato",
+      description: "Mini-guia com técnicas leves e eficazes para pais e líderes ensinarem com mais leveza."
     },
     {
       icon: Award,
-      title: "Certificado Herói da Fé para Imprimir",
-      description: "As crianças AMAM! Entregue ao final de cada ciclo e crie um momento épico de celebração."
+      title: "Certificado Herói da Fé",
+      description: "As crianças amam! Crie um momento épico de celebração ao final de cada ciclo."
     }
   ];
 
