@@ -59,6 +59,12 @@
       "description": "Depoimento de Rafael S.",
       "imageUrl": "https://i.postimg.cc/sXhrsK7X/Captura-de-tela-2025-11-20-152258.png",
       "imageHint": "depoimento cliente"
+    },
+    {
+      "id": "guarantee-seal",
+      "description": "Selo de Garantia de 7 Dias",
+      "imageUrl": "https://i.postimg.cc/0y03GFd2/Selo-de-Garantia-de-7-Dias-PNG-Transparente-Sem-Fundo.png",
+      "imageHint": "guarantee seal"
     }
   ]
 }
