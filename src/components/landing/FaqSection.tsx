@@ -9,7 +9,7 @@ import { faq } from "@/lib/content";
   
 export function FaqSection() {
     return (
-        <section className="bg-background">
+        <section className="bg-white">
             <div className="container mx-auto">
                 <div className="text-center">
                     <h2 className="font-headline text-3xl font-bold tracking-tight sm:text-4xl">
