@@ -15,10 +15,10 @@ export default function Home() {
         <HeroSection />
         <WhatsIncludedSection />
         <FinalCtaSection />
+        <FaqSection />
         <BenefitsSection />
         <TestimonialsSection />
         <GuaranteeSection />
-        <FaqSection />
       </main>
       <Footer />
     </div>
