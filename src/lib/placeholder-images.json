@@ -56,9 +56,9 @@
     },
     {
       "id": "testimonial-3",
-      "description": "A father and son reading a book together",
-      "imageUrl": "https://images.unsplash.com/photo-1564989951309-d4cfecbf1990?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxmYXRoZXIlMjBzb258ZW58MHx8fHwxNzYzNTkyMTYwfDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "father son"
+      "description": "Depoimento de Rafael S.",
+      "imageUrl": "https://i.postimg.cc/sXhrsK7X/Captura-de-tela-2025-11-20-152258.png",
+      "imageHint": "depoimento cliente"
     }
   ]
 }
