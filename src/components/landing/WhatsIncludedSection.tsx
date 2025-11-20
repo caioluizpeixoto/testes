@@ -21,7 +21,7 @@ export function WhatsIncludedSection() {
                 alt={gamesGridImage.description}
                 width={800}
                 height={600}
-                className="rounded-lg shadow-xl"
+                className="rounded-lg"
                 data-ai-hint={gamesGridImage.imageHint}
               />
             </div>
