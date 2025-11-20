@@ -2,7 +2,6 @@
 import { HeroSection } from '@/components/landing/HeroSection';
 import { WhatsIncludedSection } from '@/components/landing/WhatsIncludedSection';
 import { BenefitsSection } from '@/components/landing/BenefitsSection';
-import { BonusSection } from '@/components/landing/BonusSection';
 import { TestimonialsSection } from '@/components/landing/TestimonialsSection';
 import { GuaranteeSection } from '@/components/landing/GuaranteeSection';
 import { FinalCtaSection } from '@/components/landing/FinalCtaSection';
@@ -15,7 +14,6 @@ export default function Home() {
         <HeroSection />
         <WhatsIncludedSection />
         <BenefitsSection />
-        <BonusSection />
         <TestimonialsSection />
         <GuaranteeSection />
         <FinalCtaSection />
