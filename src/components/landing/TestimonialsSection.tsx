@@ -2,6 +2,14 @@ import Image from 'next/image';
 import { testimonials } from '@/lib/content';
 import { PlaceHolderImages } from '@/lib/placeholder-images';
 import { Card, CardContent } from '@/components/ui/card';
+import {
+  Carousel,
+  CarouselContent,
+  CarouselItem,
+  CarouselNext,
+  CarouselPrevious,
+} from "@/components/ui/carousel";
+import { Star } from 'lucide-react';
 
 export function TestimonialsSection() {
   return (
@@ -15,33 +23,54 @@ export function TestimonialsSection() {
             Veja o que estão dizendo sobre os jogos que estão transformando famílias e ministérios.
           </p>
         </div>
-        <div className="mt-12 grid grid-cols-1 gap-8 md:grid-cols-2 lg:grid-cols-3">
-          {testimonials.map((testimonial) => {
-            const image = PlaceHolderImages.find(img => img.id === testimonial.avatar);
-            return (
-              <Card key={testimonial.id} className="flex flex-col justify-between">
-                <CardContent className="pt-6">
-                  <p className="text-muted-foreground">"{testimonial.comment}"</p>
-                </CardContent>
-                <div className="flex items-center gap-4 p-6 pt-0">
-                  {image && (
-                    <Image
-                      src={image.imageUrl}
-                      alt={testimonial.name}
-                      width={56}
-                      height={56}
-                      className="h-14 w-14 rounded-full object-cover"
-                      data-ai-hint={image.imageHint}
-                    />
-                  )}
-                  <div>
-                    <p className="font-semibold">{testimonial.name}</p>
-                    <p className="text-sm text-muted-foreground">{testimonial.role}</p>
-                  </div>
-                </div>
-              </Card>
-            );
-          })}
+        <div className="mt-12">
+          <Carousel
+            opts={{
+              align: "start",
+              loop: true,
+            }}
+            className="w-full max-w-4xl mx-auto"
+          >
+            <CarouselContent>
+              {testimonials.map((testimonial) => {
+                const image = PlaceHolderImages.find(img => img.id === testimonial.avatar);
+                return (
+                  <CarouselItem key={testimonial.id} className="md:basis-1/2 lg:basis-1/3">
+                    <div className="p-1">
+                      <Card className="flex h-full flex-col justify-between">
+                        <CardContent className="flex-1 p-6 text-center flex flex-col items-center">
+                          <div className="flex text-yellow-400 mb-4">
+                            {Array.from({ length: testimonial.rating }).map((_, i) => (
+                              <Star key={i} className="h-5 w-5 fill-current" />
+                            ))}
+                          </div>
+                          <p className="text-muted-foreground italic">"{testimonial.comment}"</p>
+                        </CardContent>
+                        <div className="flex flex-col items-center gap-2 p-6 pt-0">
+                          {image && (
+                            <Image
+                              src={image.imageUrl}
+                              alt={testimonial.name}
+                              width={64}
+                              height={64}
+                              className="h-16 w-16 rounded-full object-cover"
+                              data-ai-hint={image.imageHint}
+                            />
+                          )}
+                          <div>
+                            <p className="font-semibold text-center">{testimonial.name}</p>
+                            <p className="text-sm text-muted-foreground text-center">{testimonial.role}</p>
+                          </div>
+                        </div>
+                      </Card>
+                    </div>
+                  </CarouselItem>
+                );
+              })}
+            </CarouselContent>
+            <CarouselPrevious />
+            <CarouselNext />
+          </Carousel>
         </div>
       </div>
     </section>

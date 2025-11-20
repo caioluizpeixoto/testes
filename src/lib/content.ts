@@ -107,21 +107,24 @@ export const testimonials = [
     name: "Juliana M.",
     role: "Mãe de 2",
     avatar: "testimonial-1",
-    comment: "Usei no aniversário da minha filha e virou febre! As crianças amaram e os pais pediram o link. Uma forma incrível de unir diversão e fé."
+    comment: "Usei no aniversário da minha filha e virou febre! As crianças amaram e os pais pediram o link. Uma forma incrível de unir diversão e fé.",
+    rating: 5
   },
   {
     id: "testimonial-2",
     name: "Pastor Carlos",
     role: "Líder da EBD",
     avatar: "testimonial-2",
-    comment: "Na EBD, usamos toda semana. Economiza meu tempo de preparo e mantém todas as crianças atentas e engajadas. O material é de altíssima qualidade."
+    comment: "Na EBD, usamos toda semana. Economiza meu tempo de preparo e mantém todas as crianças atentas e engajadas. O material é de altíssima qualidade.",
+    rating: 5
   },
   {
     id: "testimonial-3",
     name: "Rafael S.",
     role: "Pai de 1",
     avatar: "testimonial-3",
-    comment: "Meu filho aprendeu mais versículos brincando do que em meses de tentativa. Nunca vi ele tão animado para falar sobre as histórias da Bíblia. Recomendo demais!"
+    comment: "Meu filho aprendeu mais versículos brincando do que em meses de tentativa. Nunca vi ele tão animado para falar sobre as histórias da Bíblia. Recomendo demais!",
+    rating: 5
   }
 ];
 
