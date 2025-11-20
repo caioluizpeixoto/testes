@@ -5,12 +5,24 @@ import { PlaceHolderImages } from '@/lib/placeholder-images';
 import { Card, CardContent } from '@/components/ui/card';
 
 export function WhatsIncludedSection() {
-  const images = PlaceHolderImages.filter(img => img.id.startsWith('games-grid'));
+  const gamesGridImage = PlaceHolderImages.find(img => img.id === 'games-grid-main');
   
   return (
-    <section className="bg-secondary/50">
+    <section className="bg-background">
       <div className="container mx-auto">
         <div className="text-center">
+          {gamesGridImage && (
+            <div className="mb-8 flex justify-center">
+              <Image
+                src={gamesGridImage.imageUrl}
+                alt={gamesGridImage.description}
+                width={800}
+                height={600}
+                className="rounded-lg shadow-xl"
+                data-ai-hint={gamesGridImage.imageHint}
+              />
+            </div>
+          )}
           <h2 className="font-headline text-3xl font-bold tracking-tight sm:text-4xl">
             Um Tesouro de 26 Jogos Bíblicos
           </h2>
