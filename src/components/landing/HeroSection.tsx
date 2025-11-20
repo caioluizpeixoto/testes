@@ -30,8 +30,8 @@ export function HeroSection() {
               Tudo de forma leve, divertida e inesquecível. Transforme o tempo de tela em tempo com propósito. Ensine valores cristãos enquanto seu filho se diverte.
             </p>
           </div>
-          <div className="flex justify-center lg:justify-start">
-             <Button size="lg" className="mt-8 text-xl font-bold">
+          <div className="flex justify-center lg:justify-start w-full">
+             <Button size="lg" className="mt-8 text-xl font-bold w-full max-w-md">
                 Tenha Acesso Agora
             </Button>
           </div>
