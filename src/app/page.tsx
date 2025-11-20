@@ -8,7 +8,6 @@ import { TestimonialsSection } from '@/components/landing/TestimonialsSection';
 import { GuaranteeSection } from '@/components/landing/GuaranteeSection';
 import { FinalCtaSection } from '@/components/landing/FinalCtaSection';
 import { Footer } from '@/components/landing/Footer';
-import { SalesNotification } from '@/components/landing/SalesNotification';
 import { GenerateBonusContentSection } from '@/components/landing/GenerateBonusContentSection';
 
 export default function Home() {
@@ -26,7 +25,6 @@ export default function Home() {
         <FinalCtaSection />
       </main>
       <Footer />
-      <SalesNotification />
     </div>
   );
 }
