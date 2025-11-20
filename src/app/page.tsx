@@ -16,8 +16,8 @@ export default function Home() {
         <WhatsIncludedSection />
         <FinalCtaSection />
         <FaqSection />
-        <BenefitsSection />
         <TestimonialsSection />
+        <BenefitsSection />
         <GuaranteeSection />
       </main>
       <Footer />
