@@ -8,11 +8,14 @@ export function WhatsIncludedSection() {
   const gamesGridImage = PlaceHolderImages.find(img => img.id === 'games-grid-main');
   
   return (
-    <section className="bg-background">
+    <section className="bg-secondary/50">
       <div className="container mx-auto">
         <div className="text-center">
+          <h2 className="font-headline text-3xl font-bold tracking-tight sm:text-4xl">
+            Um Tesouro de 26 Jogos Bíblicos
+          </h2>
           {gamesGridImage && (
-            <div className="mb-8 flex justify-center">
+            <div className="mt-8 mb-8 flex justify-center">
               <Image
                 src={gamesGridImage.imageUrl}
                 alt={gamesGridImage.description}
@@ -23,9 +26,6 @@ export function WhatsIncludedSection() {
               />
             </div>
           )}
-          <h2 className="font-headline text-3xl font-bold tracking-tight sm:text-4xl">
-            Um Tesouro de 26 Jogos Bíblicos
-          </h2>
           <p className="mx-auto mt-4 max-w-2xl text-lg text-muted-foreground">
             Tudo pronto para imprimir e usar em casa, na igreja, em células, EBD e eventos. Uma biblioteca completa de diversão com propósito.
           </p>
