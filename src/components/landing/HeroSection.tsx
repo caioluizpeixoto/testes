@@ -1,3 +1,4 @@
+
 import Image from 'next/image';
 import { PlaceHolderImages } from '@/lib/placeholder-images';
 import { Button } from '@/components/ui/button';
@@ -6,7 +7,7 @@ export function HeroSection() {
   const gamesCollage = PlaceHolderImages.find(img => img.id === 'games-collage');
 
   return (
-    <section className="bg-secondary/50">
+    <section className="bg-background">
       <div className="container mx-auto">
         <div className="grid grid-cols-1 items-center gap-12 lg:grid-cols-2">
           <div className="text-center lg:text-left">
