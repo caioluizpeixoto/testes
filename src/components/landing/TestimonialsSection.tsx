@@ -1,4 +1,6 @@
 import Image from 'next/image';
+import Autoplay from "embla-carousel-autoplay";
+import * as React from "react";
 import { testimonials } from '@/lib/content';
 import { PlaceHolderImages } from '@/lib/placeholder-images';
 import { Card, CardContent } from '@/components/ui/card';
@@ -8,10 +10,15 @@ import {
   CarouselItem,
   CarouselNext,
   CarouselPrevious,
+  CarouselDots,
 } from "@/components/ui/carousel";
 import { Star } from 'lucide-react';
 
 export function TestimonialsSection() {
+  const plugin = React.useRef(
+    Autoplay({ delay: 5000, stopOnInteraction: true })
+  )
+
   return (
     <section className="bg-secondary/50">
       <div className="container mx-auto">
@@ -25,10 +32,13 @@ export function TestimonialsSection() {
         </div>
         <div className="mt-12">
           <Carousel
+            plugins={[plugin.current]}
             opts={{
               align: "start",
               loop: true,
             }}
+            onMouseEnter={plugin.current.stop}
+            onMouseLeave={plugin.current.reset}
             className="w-full max-w-4xl mx-auto"
           >
             <CarouselContent>
@@ -70,6 +80,7 @@ export function TestimonialsSection() {
             </CarouselContent>
             <CarouselPrevious />
             <CarouselNext />
+            <CarouselDots />
           </Carousel>
         </div>
       </div>
