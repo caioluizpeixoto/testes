@@ -5,6 +5,17 @@ import { Card, CardContent, CardDescription, CardFooter, CardHeader, CardTitle }
 import { Button } from '@/components/ui/button';
 import { Badge } from '@/components/ui/badge';
 import { cn } from '@/lib/utils';
+import {
+  AlertDialog,
+  AlertDialogAction,
+  AlertDialogCancel,
+  AlertDialogContent,
+  AlertDialogDescription,
+  AlertDialogFooter,
+  AlertDialogHeader,
+  AlertDialogTitle,
+  AlertDialogTrigger,
+} from "@/components/ui/alert-dialog"
 
 interface PricingCardProps {
   planName: string;
@@ -23,6 +34,43 @@ export function PricingCard({ planName, price, description, features, buttonText
       currency: 'BRL',
     });
   };
+  
+  const UpsellDialog = () => (
+    <AlertDialog>
+      <AlertDialogTrigger asChild>
+        <Button 
+          className={cn("w-full font-bold", isPopular && "animate-zoom-in-out")}
+          size="lg" 
+          variant={isPopular ? 'secondary' : 'default'}
+        >
+          {buttonText}
+        </Button>
+      </AlertDialogTrigger>
+      <AlertDialogContent>
+        <AlertDialogHeader>
+          <AlertDialogTitle className="font-headline text-2xl">Espere! Oferta Imperdível!</AlertDialogTitle>
+          <AlertDialogDescription>
+            Não perca a chance de ter a experiência completa. Leve o <strong>Plano Completo</strong> com todos os bônus por apenas <strong>R$ 14,90</strong> no PIX! É mais conteúdo e mais transformação por um preço especial.
+          </AlertDialogDescription>
+        </AlertDialogHeader>
+        <AlertDialogFooter>
+          <AlertDialogCancel>Não, obrigado. Quero o plano Essencial.</AlertDialogCancel>
+          <AlertDialogAction>Sim! Eu quero o Plano Completo por R$ 14,90!</AlertDialogAction>
+        </AlertDialogFooter>
+      </AlertDialogContent>
+    </AlertDialog>
+  )
+  
+  const RegularButton = () => (
+     <Button 
+        className={cn("w-full font-bold", isPopular && "animate-zoom-in-out")}
+        size="lg" 
+        variant={isPopular ? 'secondary' : 'default'}
+      >
+        {buttonText}
+      </Button>
+  )
+
 
   return (
     <Card className={cn("relative flex flex-col w-full max-w-sm shadow-lg rounded-xl", isPopular ? "bg-primary text-primary-foreground" : "bg-card")}>
@@ -49,13 +97,7 @@ export function PricingCard({ planName, price, description, features, buttonText
         </ul>
       </CardContent>
       <CardFooter>
-        <Button 
-          className={cn("w-full font-bold", isPopular && "animate-zoom-in-out")}
-          size="lg" 
-          variant={isPopular ? 'secondary' : 'default'}
-        >
-          {buttonText}
-        </Button>
+        {!isPopular ? <UpsellDialog/> : <RegularButton />}
       </CardFooter>
     </Card>
   );
