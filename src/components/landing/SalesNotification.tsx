@@ -36,17 +36,28 @@ export function SalesNotification() {
       setNotification(newNotification);
       setIsVisible(true);
 
+      // Desaparecer após 3 segundos
       setTimeout(() => {
         setIsVisible(false);
       }, 3000);
     };
 
-    const initialTimeout = setTimeout(showRandomNotification, 5000);
-    const intervalId = setInterval(showRandomNotification, 30000);
+    // Lógica corrigida de intervalo
+    let intervalId: NodeJS.Timeout;
+
+    // Mostra a primeira notificação depois de 5 segundos
+    const initialTimeout = setTimeout(() => {
+      showRandomNotification();
+      // Depois da primeira, agenda as próximas a cada 30 segundos
+      intervalId = setInterval(showRandomNotification, 30000);
+    }, 5000);
+    
 
     return () => {
       clearTimeout(initialTimeout);
-      clearInterval(intervalId);
+      if (intervalId) {
+        clearInterval(intervalId);
+      }
     };
   }, []);
 
