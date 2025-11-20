@@ -1,6 +1,5 @@
 
 import { HeroSection } from '@/components/landing/HeroSection';
-import { ProblemSolutionSection } from '@/components/landing/ProblemSolutionSection';
 import { WhatsIncludedSection } from '@/components/landing/WhatsIncludedSection';
 import { BenefitsSection } from '@/components/landing/BenefitsSection';
 import { BonusSection } from '@/components/landing/BonusSection';
@@ -15,7 +14,6 @@ export default function Home() {
     <div className="flex min-h-screen flex-col">
       <main className="flex-1">
         <HeroSection />
-        <ProblemSolutionSection />
         <WhatsIncludedSection />
         <BenefitsSection />
         <BonusSection />
