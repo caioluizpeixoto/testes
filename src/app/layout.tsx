@@ -3,7 +3,7 @@ import { Toaster } from '@/components/ui/toaster';
 import './globals.css';
 
 export const metadata: Metadata = {
-  title: 'FaithPlay Adventures',
+  title: 'Diversão Bíblica',
   description: '26 jogos bíblicos infantis para imprimir e transformar o aprendizado do seu filho.',
 };
 
