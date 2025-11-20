@@ -50,7 +50,7 @@ export function PricingCard({ planName, price, description, features, buttonText
       </CardContent>
       <CardFooter>
         <Button 
-          className="w-full font-bold" 
+          className={cn("w-full font-bold", isPopular && "animate-zoom-in-out")}
           size="lg" 
           variant={isPopular ? 'secondary' : 'default'}
         >
