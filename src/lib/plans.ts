@@ -18,11 +18,10 @@ export const plans = [
       price: 27,
       description: 'Acesso total a todos os jogos, bônus e atualizações.',
       features: [
-        '✅ Tudo do Plano Essencial',
-        '🎁 +5 Bônus Exclusivos',
-        '🔄 Acesso a futuras atualizações',
-        '👨‍👩‍👧‍👦 Diversão para toda a família',
-        '💯 Melhor Custo-Benefício',
+        '🕹️ Pack Completo',
+        '📘 Guia Premium',
+        '🎁 +6 Bônus Exclusivos',
+        '🔥 Mais Conteúdo • Mais Diversão • Melhor Custo-Benefício'
       ],
       buttonText: 'Quero o Plano Completo',
       isPopular: true,

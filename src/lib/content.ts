@@ -1,4 +1,4 @@
-import { BookOpen, BrainCircuit, Clapperboard, Home, Printer, ShieldCheck, Sparkles, Users, Award, Calendar, Gift, BookHeart, FileText } from "lucide-react";
+import { BookOpen, BrainCircuit, Clapperboard, Home, Printer, ShieldCheck, Sparkles, Users, Award, Calendar, Gift, BookHeart, FileText, Music } from "lucide-react";
 import type { Icon } from 'lucide-react';
 
 export const gamesList = [
@@ -98,6 +98,11 @@ export const bonuses: { icon: Icon; title: string; description: string }[] = [
       icon: Award,
       title: "Certificado Herói da Fé",
       description: "As crianças amam! Crie um momento épico de celebração ao final de cada ciclo."
+    },
+    {
+      icon: Music,
+      title: "Playlist de Louvor Infantil",
+      description: "Uma seleção de músicas animadas para ouvir enquanto brincam e aprendem."
     }
   ];
 
