@@ -80,8 +80,7 @@ export function TestimonialsSection() {
                 );
               })}
             </CarouselContent>
-            <CarouselPrevious />
-            <CarouselNext />
+            
             <CarouselDots />
           </Carousel>
         </div>
