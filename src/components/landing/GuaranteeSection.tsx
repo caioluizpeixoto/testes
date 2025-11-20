@@ -7,7 +7,7 @@ export function GuaranteeSection() {
   return (
     <section className="bg-white">
       <div className="container mx-auto">
-        <div className="mx-auto max-w-4xl rounded-xl border-2 border-primary/20 bg-background p-8 text-center shadow-lg">
+        <div className="mx-auto max-w-4xl rounded-xl border-2 border-primary/20 bg-card p-8 text-center shadow-lg">
           <div className="mx-auto flex h-32 w-32 items-center justify-center">
             {guaranteeSeal && (
               <Image
