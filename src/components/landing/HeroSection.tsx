@@ -1,6 +1,10 @@
 import { PricingCard } from './PricingCard';
+import Image from 'next/image';
+import { PlaceHolderImages } from '@/lib/placeholder-images';
 
 export function HeroSection() {
+  const gamesCollage = PlaceHolderImages.find(img => img.id === 'games-collage');
+
   return (
     <section className="bg-secondary/50">
       <div className="container mx-auto">
@@ -13,6 +17,18 @@ export function HeroSection() {
             <p className="mt-6 max-w-2xl text-lg text-muted-foreground md:text-xl lg:mx-0 mx-auto">
               Tudo de forma leve, divertida e inesquecível. Transforme o tempo de tela em tempo com propósito. Ensine valores cristãos enquanto seu filho se diverte.
             </p>
+            {gamesCollage && (
+              <div className="mt-8 rounded-lg overflow-hidden shadow-xl">
+                 <Image
+                    src={gamesCollage.imageUrl}
+                    alt={gamesCollage.description}
+                    width={1200}
+                    height={800}
+                    className="h-full w-full object-cover"
+                    data-ai-hint={gamesCollage.imageHint}
+                />
+              </div>
+            )}
           </div>
           <div className="flex flex-col items-center gap-6 lg:flex-row lg:justify-end">
             <PricingCard

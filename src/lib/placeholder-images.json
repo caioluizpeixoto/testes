@@ -7,6 +7,12 @@
       "imageHint": "kids playing"
     },
     {
+      "id": "games-collage",
+      "description": "A collage showcasing the various printable bible games included in the kit.",
+      "imageUrl": "https://i.ibb.co/CsKdnwj/games-collage.png",
+      "imageHint": "printable games"
+    },
+    {
       "id": "games-grid-1",
       "description": "A printable game sheet for a bible-themed game",
       "imageUrl": "https://images.unsplash.com/photo-1709540238130-064efd011396?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxwcmludGFibGUlMjBnYW1lfGVufDB8fHx8MTc2MzU5MjE2MHww&ixlib=rb-4.1.0&q=80&w=1080",
