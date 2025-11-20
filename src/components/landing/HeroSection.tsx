@@ -14,9 +14,6 @@ export function HeroSection() {
               26 jogos bíblicos que fazem seu filho{' '}
               <span className="text-primary">brincar, aprender e crescer na fé</span>
             </h1>
-            <p className="mt-6 max-w-2xl text-lg text-muted-foreground md:text-xl lg:mx-0 mx-auto">
-              Tudo de forma leve, divertida e inesquecível. Transforme o tempo de tela em tempo com propósito. Ensine valores cristãos enquanto seu filho se diverte.
-            </p>
             {gamesCollage && (
               <div className="mt-8 rounded-lg overflow-hidden shadow-xl">
                  <Image
@@ -29,6 +26,9 @@ export function HeroSection() {
                 />
               </div>
             )}
+            <p className="mt-6 max-w-2xl text-lg text-muted-foreground md:text-xl lg:mx-0 mx-auto">
+              Tudo de forma leve, divertida e inesquecível. Transforme o tempo de tela em tempo com propósito. Ensine valores cristãos enquanto seu filho se diverte.
+            </p>
           </div>
           <div className="flex flex-col items-center gap-6 lg:flex-row lg:justify-end">
             <PricingCard
