@@ -20,46 +20,45 @@ export function SalesNotification() {
   useEffect(() => {
     const getRandomElement = <T,>(arr: T[]): T => arr[Math.floor(Math.random() * arr.length)];
     
-    const showRandomNotification = () => {
-      const name = `${getRandomElement(firstNames)} ${getRandomElement(lastNames)}`;
-      const locationData = getRandomElement(cities);
-      const location = `${locationData.city} - ${locationData.state}`;
-      const plan = Math.random() > 0.3 ? "Kit Completo + Bônus" : "Kit de Jogos Bíblicos";
+    let notificationTimeout: NodeJS.Timeout;
+    let visibilityTimeout: NodeJS.Timeout;
 
-      const newNotification: Notification = {
-        id: Date.now(),
-        name,
-        location,
-        plan,
-      };
+    const scheduleNextNotification = (delay: number) => {
+      notificationTimeout = setTimeout(() => {
+        const name = `${getRandomElement(firstNames)} ${getRandomElement(lastNames)}`;
+        const locationData = getRandomElement(cities);
+        const location = `${locationData.city} - ${locationData.state}`;
+        const plan = Math.random() > 0.3 ? "Kit Completo + Bônus" : "Kit de Jogos Bíblicos";
 
-      setNotification(newNotification);
-      setIsVisible(true);
+        const newNotification: Notification = {
+          id: Date.now(),
+          name,
+          location,
+          plan,
+        };
 
-      // Desaparecer após 3 segundos
-      setTimeout(() => {
-        setIsVisible(false);
-      }, 3000);
+        setNotification(newNotification);
+        setIsVisible(true);
+
+        // Define um timeout para esconder a notificação após 3 segundos
+        visibilityTimeout = setTimeout(() => {
+          setIsVisible(false);
+          // Agenda a próxima notificação para daqui a 30 segundos
+          scheduleNextNotification(30000);
+        }, 3000);
+
+      }, delay);
     };
 
-    // Lógica corrigida de intervalo
-    let intervalId: NodeJS.Timeout;
+    // Agenda a primeira notificação para aparecer em 5 segundos
+    scheduleNextNotification(5000);
 
-    // Mostra a primeira notificação depois de 5 segundos
-    const initialTimeout = setTimeout(() => {
-      showRandomNotification();
-      // Depois da primeira, agenda as próximas a cada 30 segundos
-      intervalId = setInterval(showRandomNotification, 30000);
-    }, 5000);
-    
-
+    // Função de limpeza para limpar os timeouts quando o componente for desmontado
     return () => {
-      clearTimeout(initialTimeout);
-      if (intervalId) {
-        clearInterval(intervalId);
-      }
+      clearTimeout(notificationTimeout);
+      clearTimeout(visibilityTimeout);
     };
-  }, []);
+  }, []); // O array de dependências vazio garante que este efeito rode apenas uma vez
 
   if (!notification) {
     return null;
