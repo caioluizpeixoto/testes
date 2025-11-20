@@ -2,6 +2,7 @@
 import Image from 'next/image';
 import { PlaceHolderImages } from '@/lib/placeholder-images';
 import { Button } from '@/components/ui/button';
+import Link from 'next/link';
 
 export function HeroSection() {
   const gamesCollage = PlaceHolderImages.find(img => img.id === 'games-collage');
@@ -32,9 +33,11 @@ export function HeroSection() {
             </p>
           </div>
           <div className="flex justify-center lg:justify-start w-full">
-             <Button size="lg" className="mt-8 text-xl font-bold w-full max-w-md animate-zoom-in-out">
-                Tenha Acesso Agora
-            </Button>
+            <Link href="#pricing" className="w-full max-w-md">
+                <Button size="lg" className="mt-8 text-xl font-bold w-full animate-zoom-in-out">
+                    Tenha Acesso Agora
+                </Button>
+            </Link>
           </div>
         </div>
       </div>

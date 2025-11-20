@@ -3,7 +3,7 @@ import { plans } from '@/lib/plans';
 
 export function FinalCtaSection() {
   return (
-    <section className="bg-secondary/50">
+    <section id="pricing" className="bg-secondary/50">
       <div className="container mx-auto">
         <div className="text-center">
           <h2 className="font-headline text-3xl font-bold tracking-tight sm:text-4xl">
