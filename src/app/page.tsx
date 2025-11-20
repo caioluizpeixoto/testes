@@ -13,10 +13,10 @@ export default function Home() {
       <main className="flex-1">
         <HeroSection />
         <WhatsIncludedSection />
+        <FinalCtaSection />
         <BenefitsSection />
         <TestimonialsSection />
         <GuaranteeSection />
-        <FinalCtaSection />
       </main>
       <Footer />
     </div>
