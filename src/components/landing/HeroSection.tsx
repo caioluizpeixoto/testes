@@ -31,7 +31,7 @@ export function HeroSection() {
             </p>
           </div>
           <div className="flex justify-center lg:justify-start w-full">
-             <Button size="lg" className="mt-8 text-xl font-bold w-full max-w-md">
+             <Button size="lg" className="mt-8 text-xl font-bold w-full max-w-md animate-zoom-in-out">
                 Tenha Acesso Agora
             </Button>
           </div>
