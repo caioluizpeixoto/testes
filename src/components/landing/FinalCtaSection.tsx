@@ -1,4 +1,5 @@
-import { Button } from '@/components/ui/button';
+import { PricingCard } from '@/components/landing/PricingCard';
+import { plans } from '@/lib/plans';
 
 export function FinalCtaSection() {
   return (
@@ -13,7 +14,9 @@ export function FinalCtaSection() {
           </p>
         </div>
         <div className="mt-12 flex flex-col items-center justify-center gap-8 sm:flex-row sm:items-stretch">
-          
+          {plans.map((plan) => (
+            <PricingCard key={plan.planName} {...plan} />
+          ))}
         </div>
       </div>
     </section>
