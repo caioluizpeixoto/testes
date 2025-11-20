@@ -25,7 +25,7 @@ export function PricingCard({ planName, price, description, features, buttonText
   };
 
   return (
-    <Card className={cn("relative flex flex-col w-full max-w-sm shadow-lg rounded-xl", isPopular ? "bg-primary text-primary-foreground border-4 border-yellow-400" : "bg-card")}>
+    <Card className={cn("relative flex flex-col w-full max-w-sm shadow-lg rounded-xl", isPopular ? "bg-primary text-primary-foreground" : "bg-card")}>
       {isPopular && (
         <Badge className="absolute -top-4 left-1/2 -translate-x-1/2 bg-yellow-400 text-yellow-900 font-bold animate-zoom-in-out">MAIS VENDIDO</Badge>
       )}
