@@ -4,13 +4,10 @@ import { PlaceHolderImages } from '@/lib/placeholder-images';
 export function ProblemSolutionSection() {
 
   return (
-    <section className="bg-background">
+    <section className="bg-white">
       <div className="container mx-auto">
         <div className="grid items-center gap-12 lg:grid-cols-1">
           <div className="order-1 lg:order-2 text-center lg:text-left">
-            <h2 className="font-headline text-3xl font-bold tracking-tight sm:text-4xl">
-              A infância está sendo engolida por telas. Existe um caminho melhor.
-            </h2>
             <p className="mt-6 text-lg text-muted-foreground">
               Telas rápidas, conteúdos rasos e estímulos que não ensinam nada estão disputando a atenção dos nossos filhos. Mas existe um jeito simples de direcionar tudo isso para algo eterno: brincadeiras que plantam fé.
             </p>
