@@ -110,15 +110,17 @@ export const testimonials = [
   {
     id: "testimonial-1",
     name: "Juliana M.",
-    role: "Mãe de 2",
+    city: "Curitiba",
+    state: "PR",
     avatar: "testimonial-1",
     comment: "Usei no aniversário da minha filha e virou febre! As crianças amaram e os pais pediram o link. Uma forma incrível de unir diversão e fé.",
     rating: 5
   },
   {
     id: "testimonial-2",
-    name: "Pastor Carlos",
-    role: "Líder da EBD",
+    name: "Carlos S.",
+    city: "Recife",
+    state: "PE",
     avatar: "testimonial-2",
     comment: "Na EBD, usamos toda semana. Economiza meu tempo de preparo e mantém todas as crianças atentas e engajadas. O material é de altíssima qualidade.",
     rating: 5
@@ -126,7 +128,8 @@ export const testimonials = [
   {
     id: "testimonial-3",
     name: "Rafael S.",
-    role: "Pai de 1",
+    city: "São Paulo",
+    state: "SP",
     avatar: "testimonial-3",
     comment: "Meu filho aprendeu mais versículos brincando do que em meses de tentativa. Nunca vi ele tão animado para falar sobre as histórias da Bíblia. Recomendo demais!",
     rating: 5

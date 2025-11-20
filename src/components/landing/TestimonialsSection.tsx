@@ -71,7 +71,7 @@ export function TestimonialsSection() {
                           )}
                           <div>
                             <p className="font-semibold text-center">{testimonial.name}</p>
-                            <p className="text-sm text-muted-foreground text-center">{testimonial.role}</p>
+                            <p className="text-sm text-muted-foreground text-center">{testimonial.city}, {testimonial.state}</p>
                           </div>
                         </div>
                       </Card>
