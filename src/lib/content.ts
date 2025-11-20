@@ -151,3 +151,30 @@ export const cities = [
   { city: "Goiânia", state: "GO" },
   { city: "Brasília", state: "DF" }
 ];
+
+export const faq = [
+  {
+    question: "Como vou receber os jogos?",
+    answer: "O acesso é imediato após a confirmação do pagamento. Você receberá um e-mail com um link para baixar todos os jogos em formato PDF, prontos para imprimir em qualquer impressora caseira."
+  },
+  {
+    question: "Posso usar na minha igreja ou escola?",
+    answer: "Sim! Seu acesso permite o uso ilimitado dos jogos em casa, na igreja, em células, na Escola Bíblica Dominical (EBD), em eventos e até mesmo em escolas. O material é um ótimo recurso ministerial."
+  },
+  {
+    question: "Preciso de algum material especial para imprimir?",
+    answer: "Não. Você pode imprimir em folhas de sulfite comuns (A4). Para maior durabilidade, recomendamos um papel de gramatura maior (como 180g), mas não é obrigatório."
+  },
+  {
+    question: "Os jogos são adequados para qual idade?",
+    answer: "Os jogos foram projetados para uma ampla faixa etária, geralmente entre 4 a 12 anos. Muitos jogos podem ser adaptados para crianças mais novas ou mais velhas, tornando-os flexíveis para diferentes grupos."
+  },
+  {
+    question: "O pagamento é seguro?",
+    answer: "Sim, 100% seguro. O pagamento é processado através de uma das maiores plataformas de pagamentos digitais do Brasil, utilizando criptografia de ponta para proteger seus dados."
+  },
+  {
+    question: "E se eu não gostar?",
+    answer: "O risco é zero. Você tem uma garantia incondicional de 7 dias. Se por qualquer motivo não ficar satisfeito, basta enviar um e-mail e nós devolveremos 100% do seu dinheiro, sem perguntas."
+  }
+];

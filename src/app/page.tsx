@@ -6,6 +6,7 @@ import { TestimonialsSection } from '@/components/landing/TestimonialsSection';
 import { GuaranteeSection } from '@/components/landing/GuaranteeSection';
 import { FinalCtaSection } from '@/components/landing/FinalCtaSection';
 import { Footer } from '@/components/landing/Footer';
+import { FaqSection } from '@/components/landing/FaqSection';
 
 export default function Home() {
   return (
@@ -17,6 +18,7 @@ export default function Home() {
         <BenefitsSection />
         <TestimonialsSection />
         <GuaranteeSection />
+        <FaqSection />
       </main>
       <Footer />
     </div>
