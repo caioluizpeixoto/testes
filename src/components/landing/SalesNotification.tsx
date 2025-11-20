@@ -41,14 +41,14 @@ export function SalesNotification() {
       }, 3000);
     };
 
-    const intervalId = setInterval(showRandomNotification, 30000);
-
     // Show the first notification after an initial delay
     const initialTimeout = setTimeout(showRandomNotification, 5000);
+    // Set up the interval to show notifications every 30 seconds
+    const intervalId = setInterval(showRandomNotification, 30000);
 
     return () => {
-      clearInterval(intervalId);
       clearTimeout(initialTimeout);
+      clearInterval(intervalId);
     };
   }, []);
 
