@@ -18,7 +18,7 @@ export function WhatsIncludedSection() {
             Tudo pronto para imprimir e usar em casa, na igreja, em células, EBD e eventos. Uma biblioteca completa de diversão com propósito.
           </p>
         </div>
-        <div className="mt-12 grid grid-cols-1 gap-8 md:grid-cols-2">
+        <div className="mt-12 grid grid-cols-1 gap-8">
           <div>
             <Card>
               <CardContent className="pt-6">
@@ -33,16 +33,6 @@ export function WhatsIncludedSection() {
               </CardContent>
             </Card>
           </div>
-          <div className="overflow-hidden rounded-lg shadow-lg">
-              <Image
-                src="https://i.ibb.co/4wStF9yp/1763603927650.png"
-                alt="Coleção de jogos bíblicos"
-                width={600}
-                height={400}
-                className="h-full w-full object-cover transition-transform hover:scale-105"
-                data-ai-hint="printable games"
-              />
-            </div>
         </div>
       </div>
     </section>
