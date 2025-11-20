@@ -7,7 +7,6 @@ import { TestimonialsSection } from '@/components/landing/TestimonialsSection';
 import { GuaranteeSection } from '@/components/landing/GuaranteeSection';
 import { FinalCtaSection } from '@/components/landing/FinalCtaSection';
 import { Footer } from '@/components/landing/Footer';
-import { GenerateBonusContentSection } from '@/components/landing/GenerateBonusContentSection';
 
 export default function Home() {
   return (
@@ -17,7 +16,6 @@ export default function Home() {
         <WhatsIncludedSection />
         <BenefitsSection />
         <BonusSection />
-        <GenerateBonusContentSection />
         <TestimonialsSection />
         <GuaranteeSection />
         <FinalCtaSection />
