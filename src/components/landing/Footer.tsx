@@ -2,7 +2,7 @@ import { Bird } from 'lucide-react';
 
 export function Footer() {
   return (
-    <footer className="border-t bg-secondary/50">
+    <footer className="border-t bg-white">
       <div className="container mx-auto py-8 text-center text-sm text-muted-foreground">
         <div className="flex items-center justify-center gap-2 mb-2">
             <Bird className="h-5 w-5"/>

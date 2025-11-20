@@ -2,7 +2,7 @@ import { ShieldCheck } from 'lucide-react';
 
 export function GuaranteeSection() {
   return (
-    <section className="bg-secondary/50">
+    <section className="bg-white">
       <div className="container mx-auto">
         <div className="mx-auto max-w-4xl rounded-xl border-2 border-primary/20 bg-background p-8 text-center shadow-lg">
           <div className="mx-auto flex h-16 w-16 items-center justify-center rounded-full bg-primary text-primary-foreground">
