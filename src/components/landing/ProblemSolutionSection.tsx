@@ -4,7 +4,7 @@ import { PlaceHolderImages } from '@/lib/placeholder-images';
 export function ProblemSolutionSection() {
 
   return (
-    <section className="bg-secondary/50">
+    <section className="bg-background">
       <div className="container mx-auto">
         <div className="grid items-center gap-12 lg:grid-cols-1">
           <div className="order-1 lg:order-2 text-center lg:text-left">
