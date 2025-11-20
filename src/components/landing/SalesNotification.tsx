@@ -38,7 +38,7 @@ export function SalesNotification() {
 
       setTimeout(() => {
         setIsVisible(false);
-      }, 4000);
+      }, 3000);
     };
 
     const scheduleNextNotification = () => {
