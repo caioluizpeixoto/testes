@@ -2,7 +2,6 @@ import Image from 'next/image';
 import { PlaceHolderImages } from '@/lib/placeholder-images';
 
 export function ProblemSolutionSection() {
-  const image = PlaceHolderImages.find(img => img.id === 'family-playing');
 
   return (
     <section className="bg-secondary/50">
