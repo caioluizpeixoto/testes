@@ -3,7 +3,7 @@ import { Card } from '@/components/ui/card';
 
 export function BonusSection() {
   return (
-    <section className="bg-accent/50">
+    <section className="bg-secondary/50">
       <div className="container mx-auto">
         <div className="text-center">
           <h2 className="font-headline text-3xl font-bold tracking-tight text-accent-foreground sm:text-4xl">

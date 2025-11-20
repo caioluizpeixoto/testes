@@ -5,7 +5,7 @@ import { Card, CardContent } from '@/components/ui/card';
 
 export function TestimonialsSection() {
   return (
-    <section>
+    <section className="bg-secondary/50">
       <div className="container mx-auto">
         <div className="text-center">
           <h2 className="font-headline text-3xl font-bold tracking-tight sm:text-4xl">
