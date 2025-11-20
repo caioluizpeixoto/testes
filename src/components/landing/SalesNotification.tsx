@@ -41,9 +41,7 @@ export function SalesNotification() {
       }, 3000);
     };
 
-    // Show the first notification after an initial delay
     const initialTimeout = setTimeout(showRandomNotification, 5000);
-    // Set up the interval to show notifications every 30 seconds
     const intervalId = setInterval(showRandomNotification, 30000);
 
     return () => {
@@ -52,9 +50,12 @@ export function SalesNotification() {
     };
   }, []);
 
+  if (!notification) {
+    return null;
+  }
+
   return (
     <div className="fixed top-4 right-4 z-50 w-full max-w-sm">
-      {notification && (
         <Card
           className={cn(
             "p-4 shadow-2xl transition-all duration-500 ease-in-out",
@@ -73,7 +74,6 @@ export function SalesNotification() {
             </div>
           </div>
         </Card>
-      )}
     </div>
   );
 }
