@@ -4,7 +4,7 @@ import { Check } from 'lucide-react';
 
 export function BenefitsSection() {
   return (
-    <section className="bg-secondary/50">
+    <section className="bg-background">
       <div className="container mx-auto">
         <div className="text-center">
           <h2 className="font-headline text-3xl font-bold tracking-tight sm:text-4xl">
