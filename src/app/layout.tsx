@@ -1,6 +1,7 @@
 import type { Metadata } from 'next';
 import { Toaster } from '@/components/ui/toaster';
 import './globals.css';
+import { SalesNotification } from '@/components/landing/SalesNotification';
 
 export const metadata: Metadata = {
   title: 'Diversão Bíblica',
@@ -21,6 +22,7 @@ export default function RootLayout({
       </head>
       <body className="font-body antialiased">
         {children}
+        <SalesNotification />
         <Toaster />
       </body>
     </html>
