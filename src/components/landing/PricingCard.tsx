@@ -50,10 +50,10 @@ export function PricingCard({ planName, price, description, features, buttonText
         <AlertDialogHeader>
           <AlertDialogTitle className="font-headline text-2xl">Espere! Oferta Imperdível!</AlertDialogTitle>
           <AlertDialogDescription>
-            Não perca a chance de ter a experiência completa. Leve o <strong>Plano Completo</strong> com todos os bônus por apenas <strong>R$ 14,90</strong> no PIX! É mais conteúdo e mais transformação por um preço especial.
+            Não perca a chance de ter a experiência completa. Leve o <strong>Plano Completo</strong> com todos os bônus por apenas <strong>R$ 14,90</strong>! É mais conteúdo e mais transformação por um preço especial.
           </AlertDialogDescription>
         </AlertDialogHeader>
-        <AlertDialogFooter className="sm:flex-row flex-col-reverse gap-2 sm:gap-0">
+        <AlertDialogFooter className="flex-col-reverse gap-2 sm:flex-row sm:gap-0">
           <AlertDialogCancel>Não, obrigado. Quero o plano Essencial.</AlertDialogCancel>
           <AlertDialogAction>Sim! Eu quero o Plano Completo por R$ 14,90!</AlertDialogAction>
         </AlertDialogFooter>
