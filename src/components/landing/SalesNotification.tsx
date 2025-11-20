@@ -41,17 +41,15 @@ export function SalesNotification() {
       }, 3000);
     };
 
-    const scheduleNextNotification = () => {
-      const randomInterval = 30000; // 30 seconds
-      setTimeout(() => {
-        showRandomNotification();
-        scheduleNextNotification();
-      }, randomInterval);
+    const intervalId = setInterval(showRandomNotification, 30000);
+
+    // Show the first notification after an initial delay
+    const initialTimeout = setTimeout(showRandomNotification, 5000);
+
+    return () => {
+      clearInterval(intervalId);
+      clearTimeout(initialTimeout);
     };
-
-    const initialDelay = setTimeout(scheduleNextNotification, 5000); // Initial delay
-
-    return () => clearTimeout(initialDelay);
   }, []);
 
   return (
