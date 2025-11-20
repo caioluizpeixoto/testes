@@ -13,7 +13,7 @@ export function FinalCtaSection() {
           </p>
         </div>
         <div className="mt-12 flex flex-col items-center justify-center gap-8 sm:flex-row sm:items-stretch">
-          <Button size="lg" variant="gradient" className="animate-zoom-in-out text-xl font-bold">
+          <Button size="lg" variant="gradient" className="text-xl font-bold">
             Tenha acesso ao material
           </Button>
         </div>
