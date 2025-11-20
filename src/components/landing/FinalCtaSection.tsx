@@ -1,4 +1,4 @@
-import { PricingCard } from './PricingCard';
+import { Button } from '@/components/ui/button';
 
 export function FinalCtaSection() {
   return (
@@ -13,27 +13,9 @@ export function FinalCtaSection() {
           </p>
         </div>
         <div className="mt-12 flex flex-col items-center justify-center gap-8 sm:flex-row sm:items-stretch">
-          <PricingCard
-            planName="Plano Comum"
-            price={10}
-            description="Inclui apenas os 26 jogos imprimíveis."
-            features={['26 jogos bíblicos imprimíveis', 'Acesso imediato', 'Acesso vitalício', '7 dias de garantia']}
-            buttonText="Quero só os Jogos"
-            isPopular={false}
-          />
-          <PricingCard
-            planName="Plano Mais Vendido"
-            price={19.90}
-            description="Acesso completo com todos os jogos e bônus."
-            features={[
-              '26 jogos bíblicos imprimíveis',
-              '5 bônus exclusivos',
-              'Acesso vitalício',
-              'Uso ilimitado'
-            ]}
-            buttonText="Quero o Kit Completo"
-            isPopular={true}
-          />
+          <Button size="lg" variant="gradient" className="animate-zoom-in-out text-xl font-bold">
+            Tenha acesso ao material
+          </Button>
         </div>
       </div>
     </section>
