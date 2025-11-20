@@ -15,7 +15,7 @@ export const plans = [
     },
     {
       planName: 'Plano Completo',
-      price: 27,
+      price: 17.90,
       description: 'Acesso total a todos os jogos, bônus e atualizações.',
       features: [
         '✅ Tudo do plano Essencial',
