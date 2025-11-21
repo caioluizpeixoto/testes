@@ -1,7 +1,7 @@
 
 export const plans = [
     {
-      planName: 'Plano Completo',
+      planName: 'Plano Completo ❤️🤩',
       price: 17.90,
       originalPrice: 97.00,
       description: 'Acesso total a todos os jogos, bônus e atualizações.',
@@ -25,7 +25,6 @@ export const plans = [
         '🎨 Mini Atividades',
         '📘 Guia de Utilização',
         '🔥 Prático, Econômico e Educativo',
-        '➡️ A escolha ideal para iniciar!',
       ],
       buttonText: 'Quero o Plano Essencial',
       isPopular: false,
