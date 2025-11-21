@@ -6,7 +6,9 @@ export const plans = [
       originalPrice: 97.00,
       description: 'Acesso total a todos os jogos, bônus e atualizações.',
       features: [
-        '✅ Tudo do plano Essencial',
+        '🕹️ 26 Jogos Cristãos Imprimíveis',
+        '🎨 Mini Atividades',
+        '📘 Guia de Utilização',
         '🎁 +6 Bônus Exclusivos',
         '🔥 Mais Conteúdo • Mais Diversão • Melhor Custo-Benefício'
       ],
