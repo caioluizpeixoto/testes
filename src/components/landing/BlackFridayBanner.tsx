@@ -15,6 +15,20 @@ export function BlackFridayBanner() {
           🎉 OFERTA BLACK FRIDAY: Apenas essa semana! 🎉
         </span>
       </div>
+      <div className="animate-marquee inline-block">
+        <span className="mx-8">
+          🎉 OFERTA BLACK FRIDAY: Apenas essa semana! 🎉
+        </span>
+        <span className="mx-8">
+          🎉 OFERTA BLACK FRIDAY: Apenas essa semana! 🎉
+        </span>
+        <span className="mx-8">
+          🎉 OFERTA BLACK FRIDAY: Apenas essa semana! 🎉
+        </span>
+        <span className="mx-8">
+          🎉 OFERTA BLACK FRIDAY: Apenas essa semana! 🎉
+        </span>
+      </div>
     </div>
   );
 }
