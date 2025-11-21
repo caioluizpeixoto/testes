@@ -1,6 +1,7 @@
 'use client'
 
 import { Check } from 'lucide-react';
+import Link from 'next/link';
 import { Card, CardContent, CardDescription, CardFooter, CardHeader, CardTitle } from '@/components/ui/card';
 import { Button } from '@/components/ui/button';
 import { Badge } from '@/components/ui/badge';
@@ -54,7 +55,9 @@ export function PricingCard({ planName, price, description, features, buttonText
           </AlertDialogDescription>
         </AlertDialogHeader>
         <AlertDialogFooter className="flex-col-reverse gap-2 sm:flex-row sm:gap-0">
-          <AlertDialogCancel>Não, obrigado. Quero o plano Essencial.</AlertDialogCancel>
+          <AlertDialogCancel asChild>
+            <Link href="https://checkout.biblicoplay.online/VCCL1O8SCIPS">Não, obrigado. Quero o plano Essencial.</Link>
+          </AlertDialogCancel>
           <AlertDialogAction>Sim! Eu quero o Plano Completo por R$ 14,90!</AlertDialogAction>
         </AlertDialogFooter>
       </AlertDialogContent>
