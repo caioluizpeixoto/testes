@@ -1,3 +1,4 @@
+
 'use client'
 
 import { Check } from 'lucide-react';
@@ -21,13 +22,14 @@ import {
 interface PricingCardProps {
   planName: string;
   price: number;
+  originalPrice?: number;
   description: string;
   features: string[];
   buttonText: string;
   isPopular: boolean;
 }
 
-export function PricingCard({ planName, price, description, features, buttonText, isPopular }: PricingCardProps) {
+export function PricingCard({ planName, price, originalPrice, description, features, buttonText, isPopular }: PricingCardProps) {
   
   const formatPrice = (value: number) => {
     return value.toLocaleString('pt-BR', {
@@ -86,10 +88,15 @@ export function PricingCard({ planName, price, description, features, buttonText
       )}
       <CardHeader className="text-center pt-8">
         <CardTitle className="font-headline text-2xl font-bold">{planName}</CardTitle>
-        <div className="flex items-baseline justify-center gap-1 py-4">
-          <span className="text-5xl font-black tracking-tighter">
-            {formatPrice(price)}
-          </span>
+        <div className="py-4">
+          {originalPrice && (
+             <p className="text-lg line-through text-muted-foreground">De {formatPrice(originalPrice)}</p>
+          )}
+          <div className="flex items-baseline justify-center gap-1">
+            <span className="text-5xl font-black tracking-tighter">
+              {formatPrice(price)}
+            </span>
+          </div>
         </div>
         <CardDescription className={cn(isPopular ? "text-primary-foreground/80" : "text-muted-foreground")}>{description}</CardDescription>
       </CardHeader>
