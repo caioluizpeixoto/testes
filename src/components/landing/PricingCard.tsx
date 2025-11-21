@@ -58,7 +58,7 @@ export function PricingCard({ planName, price, description, features, buttonText
           <AlertDialogCancel asChild>
             <Link href="https://checkout.biblicoplay.online/VCCL1O8SCIPS">Não, obrigado. Quero o plano Essencial.</Link>
           </AlertDialogCancel>
-          <Link href="https://checkout.biblicoplay.online/VCCL1O8SCIPT">
+          <Link href="https://checkout.biblicoplay.online/VCCL1O8SCIPU">
             <AlertDialogAction>Sim! Eu quero o Plano Completo por R$ 14,90!</AlertDialogAction>
           </Link>
         </AlertDialogFooter>
@@ -67,7 +67,7 @@ export function PricingCard({ planName, price, description, features, buttonText
   )
   
   const RegularButton = () => (
-    <Link href="https://checkout.biblicoplay.online/VCCL1O8SCIPT" className="w-full">
+    <Link href="https://checkout.biblicoplay.online/VCCL1O8SCIPU" className="w-full">
      <Button 
         className={cn("w-full font-bold", isPopular && "animate-zoom-in-out")}
         size="lg" 
