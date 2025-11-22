@@ -2,7 +2,6 @@
 'use client'
 
 import { Check } from 'lucide-react';
-import Link from 'next/link';
 import { useRouter } from 'next/navigation';
 import { Card, CardContent, CardDescription, CardFooter, CardHeader, CardTitle } from '@/components/ui/card';
 import { Button } from '@/components/ui/button';
@@ -28,9 +27,10 @@ interface PricingCardProps {
   features: string[];
   buttonText: string;
   isPopular: boolean;
+  checkoutUrl: string;
 }
 
-export function PricingCard({ planName, price, originalPrice, description, features, buttonText, isPopular }: PricingCardProps) {
+export function PricingCard({ planName, price, originalPrice, description, features, buttonText, isPopular, checkoutUrl }: PricingCardProps) {
   const router = useRouter();
 
   const formatPrice = (value: number) => {
@@ -40,13 +40,24 @@ export function PricingCard({ planName, price, originalPrice, description, featu
     });
   };
   
+  const handleEssentialCheckout = () => {
+    router.push(checkoutUrl);
+  }
+  
+  const handlePopularCheckout = () => {
+    router.push(checkoutUrl);
+  }
+  
+  const handleUpsellAccept = () => {
+    router.push('https://checkout.biblicoplay.online/VCCL1O8SCIPT');
+  }
+
   const UpsellDialog = () => (
     <AlertDialog>
       <AlertDialogTrigger asChild>
         <Button 
-          className={cn("w-full font-bold", isPopular && "animate-zoom-in-out")}
+          className={cn("w-full font-bold", !isPopular && "animate-zoom-in-out")}
           size="lg" 
-          variant={isPopular ? 'secondary' : 'default'}
         >
           {buttonText}
         </Button>
@@ -59,23 +70,22 @@ export function PricingCard({ planName, price, originalPrice, description, featu
           </AlertDialogDescription>
         </AlertDialogHeader>
         <AlertDialogFooter className="flex-col-reverse gap-2 sm:flex-row sm:gap-0">
-          <AlertDialogCancel onClick={() => router.push('https://checkout.biblicoplay.online/VCCL1O8SCIPS')}>Não, obrigado. Quero o plano Essencial.</AlertDialogCancel>
-          <AlertDialogAction onClick={() => router.push('https://checkout.biblicoplay.online/VCCL1O8SCIPT')}>Sim! Eu quero o Plano Completo por R$ 14,90!</AlertDialogAction>
+          <AlertDialogCancel onClick={handleEssentialCheckout}>Não, obrigado. Quero o plano Essencial.</AlertDialogCancel>
+          <AlertDialogAction onClick={handleUpsellAccept}>Sim! Eu quero o Plano Completo por R$ 14,90!</AlertDialogAction>
         </AlertDialogFooter>
       </AlertDialogContent>
     </AlertDialog>
   )
   
   const RegularButton = () => (
-    <Link href="https://checkout.biblicoplay.online/VCCL1O8SCIPU" className="w-full">
      <Button 
+        onClick={handlePopularCheckout}
         className={cn("w-full font-bold", isPopular && "animate-zoom-in-out")}
         size="lg" 
         variant={isPopular ? 'secondary' : 'default'}
       >
         {buttonText}
       </Button>
-    </Link>
   )
 
 
@@ -88,7 +98,7 @@ export function PricingCard({ planName, price, originalPrice, description, featu
         <CardTitle className="font-headline text-2xl font-bold">{planName}</CardTitle>
         <div className="py-4">
           {originalPrice && (
-             <p className="text-lg line-through text-muted-foreground">De {formatPrice(originalPrice)}</p>
+             <p className="text-lg line-through opacity-70">De {formatPrice(originalPrice)}</p>
           )}
           <div className="flex items-baseline justify-center gap-1">
             <span className="text-5xl font-black tracking-tighter">

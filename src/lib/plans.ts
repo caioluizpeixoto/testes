@@ -14,6 +14,7 @@ export const plans = [
       ],
       buttonText: 'Quero o Plano Completo',
       isPopular: true,
+      checkoutUrl: 'https://checkout.biblicoplay.online/VCCL1O8SCIPU',
     },
     {
       planName: 'Plano Essencial',
@@ -28,6 +29,7 @@ export const plans = [
       ],
       buttonText: 'Quero o Plano Essencial',
       isPopular: false,
+      checkoutUrl: 'https://checkout.biblicoplay.online/VCCL1O8SCIPS',
     },
   ];
   
