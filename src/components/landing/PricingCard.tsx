@@ -56,7 +56,7 @@ export function PricingCard({ planName, price, originalPrice, description, featu
     <AlertDialog>
       <AlertDialogTrigger asChild>
         <Button 
-          className={cn("w-full font-bold", !isPopular && "animate-zoom-in-out")}
+          className="w-full font-bold"
           size="lg" 
         >
           {buttonText}
@@ -80,7 +80,7 @@ export function PricingCard({ planName, price, originalPrice, description, featu
   const RegularButton = () => (
      <Button 
         onClick={handlePopularCheckout}
-        className={cn("w-full font-bold", isPopular && "animate-zoom-in-out")}
+        className="w-full font-bold"
         size="lg" 
         variant={isPopular ? 'secondary' : 'default'}
       >
