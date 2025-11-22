@@ -55,12 +55,12 @@ export function PricingCard({ planName, price, originalPrice, description, featu
         <AlertDialogHeader>
           <AlertDialogTitle className="font-headline text-2xl">Espere! Oferta Imperdível!</AlertDialogTitle>
           <AlertDialogDescription>
-            Não perca a chance de ter a experiência completa. Leve o <strong>Plano Completo</strong> com todos os bônus por apenas <strong>R$ 17,90</strong>! É mais conteúdo e mais transformação por um preço especial.
+            Não perca a chance de ter a experiência completa. Leve o <strong>Plano Completo</strong> com todos os bônus por apenas <strong>R$ 14,90</strong>! É mais conteúdo e mais transformação por um preço especial.
           </AlertDialogDescription>
         </AlertDialogHeader>
         <AlertDialogFooter className="flex-col-reverse gap-2 sm:flex-row sm:gap-0">
           <AlertDialogCancel onClick={() => router.push('https://checkout.biblicoplay.online/VCCL1O8SCIPS')}>Não, obrigado. Quero o plano Essencial.</AlertDialogCancel>
-          <AlertDialogAction onClick={() => router.push('https://checkout.biblicoplay.online/VCCL1O8SCIPU')}>Sim! Eu quero o Plano Completo por R$ 17,90!</AlertDialogAction>
+          <AlertDialogAction onClick={() => router.push('https://checkout.biblicoplay.online/VCCL1O8SCIPT')}>Sim! Eu quero o Plano Completo por R$ 14,90!</AlertDialogAction>
         </AlertDialogFooter>
       </AlertDialogContent>
     </AlertDialog>
