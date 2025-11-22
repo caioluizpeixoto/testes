@@ -3,6 +3,7 @@ import { Toaster } from '@/components/ui/toaster';
 import './globals.css';
 import { SalesNotification } from '@/components/landing/SalesNotification';
 import { BlackFridayBanner } from '@/components/landing/BlackFridayBanner';
+import Script from 'next/script';
 
 export const metadata: Metadata = {
   title: 'Diversão Bíblica',
@@ -20,6 +21,16 @@ export default function RootLayout({
         <link rel="preconnect" href="https://fonts.googleapis.com" />
         <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
         <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;900&family=Inter:wght@400;600&display=swap" rel="stylesheet" />
+        <Script id="utmify-pixel" strategy="afterInteractive">
+          {`
+            window.pixelId = "69211250d15ef9177a18ae5b";
+            var a = document.createElement("script");
+            a.setAttribute("async", "");
+            a.setAttribute("defer", "");
+            a.setAttribute("src", "https://cdn.utmify.com.br/scripts/pixel/pixel.js");
+            document.head.appendChild(a);
+          `}
+        </Script>
       </head>
       <body className="font-body antialiased">
         <BlackFridayBanner />
